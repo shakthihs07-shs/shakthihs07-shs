@@ -57,6 +57,12 @@ flowchart LR
 
 ---
 
+## Also: joiner-mover-leaver automation for Entra ID
+
+[entra-jml-automation](https://github.com/shakthihs07-shs/entra-jml-automation): an HR file drives account creation, role-based group changes and offboarding in PowerShell and Microsoft Graph, with a dry run by default, an audit log and an [access review](https://github.com/shakthihs07-shs/entra-jml-automation/blob/main/docs/sample-access-review.md) mapped to ISO 27001 A.5.15 to A.5.18. Tested against mocked Graph calls; not yet run on a live tenant.
+
+---
+
 ## Where to look, by role
 
 | If you are hiring for… | Look at | Start here |
@@ -64,7 +70,7 @@ flowchart LR
 | **GRC / compliance / IT audit** | ISO 27001 SoA and risk register, GDPR record of processing, EU AI Act and NIS2 notes, an internal audit with findings | [Evidence pack](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/06_grc_evidence_pack.md) |
 | **SOC / detection** | Sigma rules mapped to ATT&CK, incident pipeline, honest ML results, AI triage with injection defences | [Rules](https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot/soc/rules) · [SOC design](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/10_live_soc_and_ai_analyst.md) |
 | **Security engineering** | Hardened containers, firewall rules, CI with 235 tests, a watchdog and monitoring, outages documented | [Honeypot](https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot) |
-| **IAM / IT operations** | Experience with Okta, Microsoft Entra ID, Intune, Jamf, SSO/MFA/SCIM, GPO and endpoint automation | Experience below, and [LinkedIn](https://www.linkedin.com/in/shakthi-hassan-sangameshwara) |
+| **IAM / IT operations** | Experience with Okta, Microsoft Entra ID, Intune, Jamf, SSO/MFA/SCIM, GPO and endpoint automation | [Joiner-mover-leaver automation](https://github.com/shakthihs07-shs/entra-jml-automation), experience below, and [LinkedIn](https://www.linkedin.com/in/shakthi-hassan-sangameshwara) |
 
 ---
 
