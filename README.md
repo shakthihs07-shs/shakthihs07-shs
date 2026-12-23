@@ -1,6 +1,7 @@
 <p align="center"><img src="banner.svg" alt="Shakthi Hassan Sangameshwara: cybersecurity, GRC and identity and access" width="100%"></p>
 
 <p align="center">
+  <a href="https://shakthihs07-shs.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-website-0b6bcb"></a>
   <a href="https://www.linkedin.com/in/shakthi-hassan-sangameshwara"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?logo=linkedin&logoColor=white"></a>
   <a href="https://shakthihs07-shs.github.io/ids-demo/soc/"><img alt="Live SOC console" src="https://img.shields.io/badge/live-SOC%20console-2ea44f"></a>
   <a href="https://shakthihs07-shs.github.io/ids-demo/tracker/"><img alt="Live attack tracker" src="https://img.shields.io/badge/live-attack%20tracker-2ea44f"></a>
@@ -19,7 +20,7 @@ Outside work I build security systems and **measure them honestly**, including w
 
 ## Featured project: a live SOC, not a screenshot
 
-An internet-facing honeypot receives real attacks (about **20,000 events an hour**). Around it I built what a security team builds: detection, incident triage with an AI analyst, and the ISO 27001 governance, all tested and open source.
+An internet-facing honeypot receives real attacks (**over 100,000 events a day**). Around it I built what a security team builds: detection, incident triage with an AI analyst, and the ISO 27001 governance, all tested and open source.
 
 | Open it | What you will see |
 |---|---|
