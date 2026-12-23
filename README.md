@@ -64,6 +64,7 @@ flowchart LR
 | **[Joiner-mover-leaver automation](https://github.com/shakthihs07-shs/entra-jml-automation)** | An HR file drives Entra ID account creation, role-based group changes and offboarding, with a dry run by default and an [access review](https://github.com/shakthihs07-shs/entra-jml-automation/blob/main/docs/sample-access-review.md) mapped to ISO 27001 A.5.15 to A.5.18 | Mocked Microsoft Graph calls; not yet run on a live tenant |
 | **[Device compliance baseline](https://github.com/shakthihs07-shs/intune-compliance-baseline)** | One ISO 27001-mapped baseline generates Intune policies for Windows and macOS and a [gap report](https://github.com/shakthihs07-shs/intune-compliance-baseline/blob/main/docs/sample-report.md) | Checks run on a real Windows laptop and a GitHub-hosted Mac; not yet tried on an Intune tenant |
 | **[AI agent and MCP permission auditor](https://github.com/shakthihs07-shs/mcp-permission-auditor)** | Flags secrets, excessive access and unpinned packages in agent configs, mapped to the OWASP Agentic Top 10 ([sample report](https://github.com/shakthihs07-shs/mcp-permission-auditor/blob/main/docs/sample-report.md)) | Fictional configs; checks configuration only |
+| **[Read-only AI agent](https://github.com/shakthihs07-shs/read-only-agent)** | A security analyst agent limited in code so that even a hijacked model cannot write or delete anything ([attack results](https://github.com/shakthihs07-shs/read-only-agent/blob/main/docs/attack-results.md)) | A simulated hijacked model on every push; not yet run with a real model |
 
 ---
 
@@ -73,7 +74,7 @@ flowchart LR
 |---|---|---|
 | **GRC / compliance / IT audit** | ISO 27001 SoA and risk register, GDPR record of processing, EU AI Act and NIS2 notes, an internal audit with findings | [Evidence pack](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/06_grc_evidence_pack.md) |
 | **SOC / detection** | Sigma rules mapped to ATT&CK, incident pipeline, honest ML results, AI triage with injection defences | [Rules](https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot/soc/rules) · [SOC design](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/10_live_soc_and_ai_analyst.md) |
-| **Security engineering** | Hardened containers, firewall rules, CI with 235 tests, a watchdog and monitoring, outages documented | [Honeypot](https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot) · [Agent permission auditor](https://github.com/shakthihs07-shs/mcp-permission-auditor) |
+| **Security engineering** | Hardened containers, firewall rules, CI with 235 tests, a watchdog and monitoring, outages documented | [Honeypot](https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot) · [Agent permission auditor](https://github.com/shakthihs07-shs/mcp-permission-auditor) · [Read-only agent](https://github.com/shakthihs07-shs/read-only-agent) |
 | **IAM / IT operations** | Experience with Okta, Microsoft Entra ID, Intune, Jamf, SSO/MFA/SCIM, GPO and endpoint automation | [Joiner-mover-leaver automation](https://github.com/shakthihs07-shs/entra-jml-automation), [device compliance baseline](https://github.com/shakthihs07-shs/intune-compliance-baseline), experience below, and [LinkedIn](https://www.linkedin.com/in/shakthi-hassan-sangameshwara) |
 
 ---
