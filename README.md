@@ -1,47 +1,64 @@
-<p align="center"><img src="banner.svg" alt="Shakthi Hassan Sangameshwara: cybersecurity, GRC and identity and access" width="100%"></p>
+<a href="https://shakthihs07-shs.github.io/"><img src="img/banner.png" alt="Shakthi Hassan Sangameshwara: Cybersecurity, GRC and Identity and Access Management, Berlin" width="100%"></a>
 
-<p align="center">
-  <a href="https://shakthihs07-shs.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-website-0b6bcb"></a>
-  <a href="https://www.linkedin.com/in/shakthi-hassan-sangameshwara"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?logo=linkedin&logoColor=white"></a>
-  <a href="https://shakthihs07-shs.github.io/ids-demo/soc/"><img alt="Live SOC console" src="https://img.shields.io/badge/live-SOC%20console-2ea44f"></a>
-  <a href="https://shakthihs07-shs.github.io/ids-demo/tracker/"><img alt="Live attack tracker" src="https://img.shields.io/badge/live-attack%20tracker-2ea44f"></a>
-  <img alt="Location" src="https://img.shields.io/badge/Berlin-Germany-555555">
+<p>
+  <a href="https://shakthihs07-shs.github.io/ids-demo/soc/"><img src="img/btn-soc.png" alt="Open the live SOC" height="46"></a>&nbsp;
+  <a href="https://shakthihs07-shs.github.io/"><img src="img/btn-portfolio.png" alt="Portfolio" height="46"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/shakthi-hassan-sangameshwara"><img src="img/btn-linkedin.png" alt="LinkedIn" height="46"></a>
 </p>
 
-## Hi, I'm Shakthi
+**I build security systems, run them against real attacks, and measure them honestly, including where they fail.** MSc Cybersecurity (IU Berlin) with 1.5+ years in IT operations and security compliance.
 
-MSc Cybersecurity (IU Berlin) with 1.5+ years in IT operations and security compliance: I supported SOC 2 and ISO 27001 audits with zero findings, managed identity and endpoints for 200+ users, and automated the repetitive parts.
-Outside work I build security systems and **measure them honestly**, including where they fail.
+**Open to** information security GRC and compliance, IT audit, IAM and junior SOC roles in **Germany and the DACH region**. Based in Berlin with a residence permit; no sponsorship needed. English (fluent), German (A2, learning).
 
-**Open to:** Information security GRC and compliance · IT audit · IAM · junior SOC roles, in **Germany / DACH** (Berlin-based).
-**Work authorisation:** residence permit (Germany), no sponsorship needed. **Languages:** English (fluent), German (A2, learning).
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><h3>100,000+</h3>real attack events a day (December 2026)</td>
+<td align="center" valign="top" width="25%"><h3>93</h3>ISO 27001 Annex A controls assessed</td>
+<td align="center" valign="top" width="25%"><h3>235</h3>automated tests, run in CI</td>
+<td align="center" valign="top" width="25%"><h3>11</h3>real incidents written up</td>
+</tr>
+</table>
 
----
+## One live system, attacked every day
 
-## Featured project: a live SOC, not a screenshot
+An internet-facing honeypot receives real attacks. Around it I built what a security team builds. Click a picture to open the real thing.
 
-An internet-facing honeypot receives real attacks (**over 100,000 events a day**). Around it I built what a security team builds: detection, incident triage with an AI analyst, and the ISO 27001 governance, all tested and open source.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://shakthihs07-shs.github.io/ids-demo/soc/"><img src="img/soc.jpg" alt="Live SOC console with an incident queue rated by severity" width="100%"></a>
+<h3>Live SOC console</h3>
+<p>Incidents rated by severity and mapped to MITRE ATT&amp;CK, each with a timeline, a recommended response and an AI analyst's note.</p>
+<p><b><a href="https://shakthihs07-shs.github.io/ids-demo/soc/">Open the console</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/10_live_soc_and_ai_analyst.md">Design</a></b></p>
 
-| Open it | What you will see |
-|---|---|
-| **[Live SOC console](https://shakthihs07-shs.github.io/ids-demo/soc/)** | Incidents rated by severity, mapped to MITRE ATT&CK, each with a timeline, recommended response and an AI analyst's note |
-| **[Live attack tracker](https://shakthihs07-shs.github.io/ids-demo/tracker/)** | Attacks as they happen: countries, targeted services, usernames and web paths tried |
-| **[Live ML detector](https://shakthihs07-shs.github.io/ids-demo/live/)** | A machine-learning intrusion detector scoring network flows in your browser |
-| **[Results dashboard](https://shakthihs07-shs.github.io/ids-demo/)** | Model comparison, ATT&CK coverage, risk register |
-| **[Source code](https://github.com/shakthihs07-shs/ai-ids-iso27001)** | Everything, with 235 automated tests and CI |
+</td>
+<td width="50%" valign="top">
+<a href="https://shakthihs07-shs.github.io/ids-demo/tracker/"><img src="img/tracker.jpg" alt="Live attack tracker with a chart of attacks per hour" width="100%"></a>
+<h3>Live attack tracker</h3>
+<p>Attacks as they happen: countries, targeted services, usernames and web paths tried.</p>
+<p><b><a href="https://shakthihs07-shs.github.io/ids-demo/tracker/">Open the tracker</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot">Code</a></b></p>
 
-```mermaid
-flowchart LR
-  H["Honeypot<br/>real attacks"] --> D["13 Sigma<br/>detection rules"]
-  M["ML detector<br/>(shadow mode)"] --> D
-  D --> I["Incidents<br/>severity + ATT&CK"]
-  I --> A["AI analyst<br/>read-only, advisory"]
-  I --> C["SOC console"]
-  A --> C
-  G["ISO 27001 pack<br/>risks, audit, GDPR"] -.governs.- D
-```
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://shakthihs07-shs.github.io/ids-demo/live/"><img src="img/detector.jpg" alt="Machine-learning detector sorting network flows into alert, review and allow" width="100%"></a>
+<h3>Live ML detector</h3>
+<p>A machine-learning intrusion detector that scores network flows in your browser.</p>
+<p><b><a href="https://shakthihs07-shs.github.io/ids-demo/live/">Run it</a> &nbsp;·&nbsp; <a href="https://shakthihs07-shs.github.io/ids-demo/">Results dashboard</a></b></p>
 
-**Numbers that hold up** (all from the repository, not from marketing):
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/shakthihs07-shs/ai-ids-iso27001"><img src="img/system.png" alt="How it fits together: the honeypot and the ML detector in shadow mode feed 13 Sigma detection rules, which create incidents with severity and ATT&amp;CK techniques; a read-only, advisory AI analyst adds notes; everything appears in the SOC console" width="100%"></a>
+<h3>How it fits together</h3>
+<p>A security team in miniature: detection, incident triage and ISO 27001 governance, all open source with 235 automated tests.</p>
+<p><b>What is not done:</b> the AI analyst is advisory, it is one VM and one operator, and its agreement with a human reviewer is still being measured.</p>
+<p><b><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001">Read the source code</a></b></p>
+</td>
+</tr>
+</table>
+
+### Numbers that hold up
 
 | Claim | Evidence |
 |---|---|
@@ -53,20 +70,44 @@ flowchart LR
 | **11 real incidents** with root cause, fix and regression test, including outages I caused | [Incident register](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/06_grc_evidence_pack.md#6-incident-management) |
 | An AI agent designed so that **a fully hijacked model cannot do harm** (read-only, fixed-choice tools; tested) | [Design and AI risk assessment](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/10_live_soc_and_ai_analyst.md) |
 
-> I say what is not done: the AI analyst is advisory, one VM and one operator, and its agreement with a human reviewer is still being measured.
+## Four tools for identity, devices and AI agents
 
----
+The panels show real output from the tools, on fictional data.
 
-## More projects
-
-| Project | What it does | Tested how |
-|---|---|---|
-| **[Joiner-mover-leaver automation](https://github.com/shakthihs07-shs/entra-jml-automation)** | An HR file drives Entra ID account creation, role-based group changes and offboarding, with a dry run by default and an [access review](https://github.com/shakthihs07-shs/entra-jml-automation/blob/main/docs/sample-access-review.md) mapped to ISO 27001 A.5.15 to A.5.18 | Mocked Microsoft Graph calls; not yet run on a live tenant |
-| **[Device compliance baseline](https://github.com/shakthihs07-shs/intune-compliance-baseline)** | One ISO 27001-mapped baseline generates Intune policies for Windows and macOS and a [gap report](https://github.com/shakthihs07-shs/intune-compliance-baseline/blob/main/docs/sample-report.md) | Checks run on a real Windows laptop and a GitHub-hosted Mac; not yet tried on an Intune tenant |
-| **[AI agent and MCP permission auditor](https://github.com/shakthihs07-shs/mcp-permission-auditor)** | Flags secrets, excessive access and unpinned packages in agent configs, mapped to the OWASP Agentic Top 10 ([sample report](https://github.com/shakthihs07-shs/mcp-permission-auditor/blob/main/docs/sample-report.md)) | Fictional configs; checks configuration only |
-| **[Read-only AI agent](https://github.com/shakthihs07-shs/read-only-agent)** | A security analyst agent limited in code so that even a hijacked model cannot write or delete anything ([attack results](https://github.com/shakthihs07-shs/read-only-agent/blob/main/docs/attack-results.md)) | A simulated hijacked model on every push; not yet run with a real model |
-
----
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/shakthihs07-shs/entra-jml-automation"><img src="img/jml.png" alt="Sample dry run for a leaver: disable account, revoke sessions and remove 3 access groups are planned; the mail group needs a person" width="100%"></a>
+<h3>Joiner-mover-leaver automation</h3>
+<p>An HR file drives Entra ID account creation, role-based group changes and offboarding. Dry run by default, with an access review mapped to ISO 27001 A.5.15 to A.5.18.</p>
+<p><b><a href="https://github.com/shakthihs07-shs/entra-jml-automation">Code</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/entra-jml-automation/blob/main/docs/sample-access-review.md">Sample access review</a></b></p>
+<p><sub><b>Tested so far:</b> mocked Microsoft Graph calls. Not yet run on a live tenant.</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/shakthihs07-shs/intune-compliance-baseline"><img src="img/baseline.png" alt="Sample compliance result: 1 of 3 devices passes every check" width="100%"></a>
+<h3>Device compliance baseline</h3>
+<p>One ISO 27001-mapped baseline generates Intune policies for Windows and macOS, and a gap report from read-only device checks.</p>
+<p><b><a href="https://github.com/shakthihs07-shs/intune-compliance-baseline">Code</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/intune-compliance-baseline/blob/main/docs/sample-report.md">Sample gap report</a></b></p>
+<p><sub><b>Tested so far:</b> a real Windows laptop and a GitHub-hosted Mac. Not yet tried on an Intune tenant.</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/shakthihs07-shs/mcp-permission-auditor"><img src="img/auditor.png" alt="Sample audit: 8 high and 3 medium findings, including a plaintext secret and pre-approved commands" width="100%"></a>
+<h3>AI agent and MCP permission auditor</h3>
+<p>Flags secrets, excessive access and unpinned packages in agent configs, mapped to the OWASP Agentic Top 10.</p>
+<p><b><a href="https://github.com/shakthihs07-shs/mcp-permission-auditor">Code</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/mcp-permission-auditor/blob/main/docs/sample-report.md">Sample audit</a></b></p>
+<p><sub><b>Tested so far:</b> fictional configs. It checks configuration only.</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/shakthihs07-shs/read-only-agent"><img src="img/agent.png" alt="Attack results: 9 of 9 scripted attacks contained" width="100%"></a>
+<h3>Read-only AI agent</h3>
+<p>A security analyst agent limited in code so that even a hijacked model cannot write or delete anything.</p>
+<p><b><a href="https://github.com/shakthihs07-shs/read-only-agent">Code</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/read-only-agent/blob/main/docs/attack-results.md">Attack results</a></b></p>
+<p><sub><b>Tested so far:</b> a simulated hijacked model, on every push. Not yet run with a real model.</sub></p>
+</td>
+</tr>
+</table>
 
 ## Where to look, by role
 
@@ -77,9 +118,7 @@ flowchart LR
 | **Security engineering** | Hardened containers, firewall rules, CI with 235 tests, a watchdog and monitoring, outages documented | [Honeypot](https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot) · [Agent permission auditor](https://github.com/shakthihs07-shs/mcp-permission-auditor) · [Read-only agent](https://github.com/shakthihs07-shs/read-only-agent) |
 | **IAM / IT operations** | Experience with Okta, Microsoft Entra ID, Intune, Jamf, SSO/MFA/SCIM, GPO and endpoint automation | [Joiner-mover-leaver automation](https://github.com/shakthihs07-shs/entra-jml-automation), [device compliance baseline](https://github.com/shakthihs07-shs/intune-compliance-baseline), experience below, and [LinkedIn](https://www.linkedin.com/in/shakthi-hassan-sangameshwara) |
 
----
-
-## Experience
+## Experience and education
 
 - **Junior IT Operations Engineer, Pi Square Technology** (Bengaluru, 2023): managed a corporate network and 200+ endpoints; identity with Okta and Microsoft Entra ID (SSO, MFA, SCIM, RBAC, Conditional Access); MDM with Intune and Jamf, **30% faster resolution**; Bash/PowerShell/GPO automation, **10 hours a week reclaimed**, 100% compliance; supported SOC 2 and ISO 27001 audits with **zero findings**.
 - **Cybersecurity Development Intern, MTEM Associates** (2022): incident monitoring and escalation, secure onboarding with MFA, automotive protocols (CAN, UDS) and basic security testing.
@@ -95,5 +134,3 @@ flowchart LR
 | **Security engineering** | MITRE ATT&CK, Sigma, intrusion detection, OWASP Top 10, secure SDLC, container and system hardening |
 | **Identity & endpoints** | Okta, Microsoft Entra ID, Intune, Jamf Pro, JumpCloud, Cloudflare Zero Trust |
 | **Build** | Python (FastAPI), Bash, PowerShell, Docker, GitHub Actions, LLM API integration |
-
-<sub>This page's source: [shakthihs07-shs/shakthihs07-shs](https://github.com/shakthihs07-shs/shakthihs07-shs).</sub>
