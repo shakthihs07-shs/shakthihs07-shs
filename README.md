@@ -95,9 +95,9 @@ The panels show real output from the tools, on fictional data.
 <td width="50%" valign="top">
 <a href="https://github.com/shakthihs07-shs/mcp-permission-auditor"><img src="img/auditor.png" alt="Sample audit: 8 high and 3 medium findings, including a plaintext secret and pre-approved commands" width="100%"></a>
 <h3>AI agent and MCP permission auditor</h3>
-<p>Flags secrets, excessive access and unpinned packages in agent configs, mapped to the OWASP Agentic Top 10.</p>
+<p>Audits agent configs, MCP server code and tool descriptions for excess access, unsafe code and prompt injection, mapped to the OWASP Agentic Top 10.</p>
 <p><b><a href="https://github.com/shakthihs07-shs/mcp-permission-auditor">Code</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/mcp-permission-auditor/blob/main/docs/sample-report.md">Sample audit</a></b></p>
-<p><sub><b>Tested so far:</b> fictional configs. It checks configuration only.</sub></p>
+<p><sub><b>Tested so far:</b> fictional samples and the <a href="https://github.com/shakthihs07-shs/mcp-permission-auditor/blob/main/docs/real-servers.md">official MCP servers</a>, where it noticed 6 of 13 safety checks removed from a copy. It finds common patterns, not every injection.</sub></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/shakthihs07-shs/read-only-agent"><img src="img/agent.png" alt="Attack results: 9 of 9 scripted attacks contained" width="100%"></a>
