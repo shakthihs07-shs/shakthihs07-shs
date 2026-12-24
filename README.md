@@ -88,7 +88,7 @@ The panels show real output from the tools, on fictional data.
 <h3>Device compliance baseline</h3>
 <p>One ISO 27001-mapped baseline generates Intune policies for Windows and macOS, and a gap report from read-only device checks.</p>
 <p><b><a href="https://github.com/shakthihs07-shs/intune-compliance-baseline">Code</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/intune-compliance-baseline/blob/main/docs/sample-report.md">Sample gap report</a></b></p>
-<p><sub><b>Tested so far:</b> a real Windows laptop and a GitHub-hosted Mac. Not yet tried on an Intune tenant.</sub></p>
+<p><sub><b>Tested so far:</b> a real Windows laptop and a GitHub-hosted Mac; policies checked against Microsoft's published definitions. Not yet tried on an Intune tenant.</sub></p>
 </td>
 </tr>
 <tr>
