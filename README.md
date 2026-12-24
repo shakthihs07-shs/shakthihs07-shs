@@ -119,12 +119,12 @@ A fictional 25-person company &mdash; file server, staff portal, logins and Wazu
 
 | Attacker step | Weak settings | After hardening |
 |---|---|---|
-| Account takeover with a stolen password | gets in | blocked (second factor) |
-| Targeted password guessing | gets in | account locked out |
-| Ransomware-style run on 40 files | all renamed | 27 saved, auto-contained |
-| Every attack step | &mdash; | still detected |
+| Portal login with a stolen password | got in | stopped at the second factor |
+| Targeted password guessing | got in | account locked out |
+| SSH with the same password | refused | refused |
+| Ransomware-style rename of 15 files | 15 renamed | 15 renamed (still) |
 
-Multi-factor login and lockout close the stolen-password paths; least privilege keeps the damage to one folder and a backup restores it; and when the ransomware alert fires, an automatic response disables the account mid-attack. Working controls mapped to ISO 27001:2022.
+Multi-factor login does not cover the file share, so the files there were still renamed: folder permissions keep that to one folder, and a backup restored all 15. In a separate, deliberately slow run on 40 files, an automatic response disabled the account after 13 were renamed and 27 stayed intact. Controls mapped to ISO 27001:2022.
 
 <p><b><a href="https://github.com/shakthihs07-shs/company-defence-lab">Code and full write-up</a></b></p>
 
