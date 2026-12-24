@@ -23,7 +23,7 @@
 
 | If you are hiring for… | Look at | Start here |
 |---|---|---|
-| **GRC / compliance / IT audit** | ISO 27001 SoA and risk register, GDPR record of processing, EU AI Act and NIS2 notes, an internal audit with findings | [Evidence pack](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/06_grc_evidence_pack.md) |
+| **GRC / compliance / IT audit** | ISO 27001 SoA and risk register, GDPR record of processing, EU AI Act and NIS2 notes, an internal audit with findings, daily control checks | [Evidence pack](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/06_grc_evidence_pack.md) · [Live compliance dashboard](https://shakthihs07-shs.github.io/live-compliance/) |
 | **SOC / detection** | Sigma rules mapped to ATT&CK, incident pipeline, honest ML results, AI triage with injection defences | [Rules](https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot/soc/rules) · [SOC design](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/10_live_soc_and_ai_analyst.md) |
 | **Security engineering** | Hardened containers, firewall rules, CI with 235 tests, a watchdog and monitoring, outages documented | [Honeypot](https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot) · [Agent permission auditor](https://github.com/shakthihs07-shs/mcp-permission-auditor) · [Read-only agent](https://github.com/shakthihs07-shs/read-only-agent) |
 | **IAM / IT operations** | Experience with Okta, Microsoft Entra ID, Intune, Jamf, SSO/MFA/SCIM, GPO and endpoint automation | [Joiner-mover-leaver automation](https://github.com/shakthihs07-shs/entra-jml-automation), [device compliance baseline](https://github.com/shakthihs07-shs/intune-compliance-baseline), experience below, and [LinkedIn](https://www.linkedin.com/in/shakthi-hassan-sangameshwara) |
@@ -78,6 +78,23 @@ An internet-facing honeypot receives real attacks. Around it I built what a secu
 | An **internal audit** with real findings and corrective actions | [Audit report](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/07_internal_audit_2026-11.md) |
 | **11 real incidents** with root cause, fix and regression test, including outages I caused | [Incident register](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/06_grc_evidence_pack.md#6-incident-management) |
 | An AI agent designed so that **a fully hijacked model cannot do harm** (read-only, fixed-choice tools; tested) | [Design and AI risk assessment](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/10_live_soc_and_ai_analyst.md) |
+
+## Ten ISO 27001 controls, checked every day
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://shakthihs07-shs.github.io/live-compliance/"><img src="img/compliance.jpg" alt="Live compliance dashboard: 10 of 10 controls pass everywhere they apply, with no open findings, on 24 December 2026" width="100%"></a>
+</td>
+<td width="50%" valign="top">
+<h3>Live compliance platform</h3>
+<p>Tests the honeypot server and six public repositories, including its own. Each failure becomes a finding with an owner and a deadline, and closes only when a later check passes.</p>
+<p>Its first checks found <b>13 gaps in my own repositories</b>. I fixed them the same day.</p>
+<p><b><a href="https://shakthihs07-shs.github.io/live-compliance/">Open the dashboard</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/live-compliance">Code</a></b></p>
+<p><sub><b>Limits:</b> it sees only what an outsider can see, and passing a check does not mean the whole ISO control is met.</sub></p>
+</td>
+</tr>
+</table>
 
 ## Four tools for identity, devices and AI agents
 
