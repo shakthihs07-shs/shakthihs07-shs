@@ -104,7 +104,7 @@ The panels show real output from the tools, on fictional data.
 <h3>Read-only AI agent</h3>
 <p>A security analyst agent limited in code so that even a hijacked model cannot write or delete anything.</p>
 <p><b><a href="https://github.com/shakthihs07-shs/read-only-agent">Code</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/read-only-agent/blob/main/docs/attack-results.md">Attack results</a></b></p>
-<p><sub><b>Tested so far:</b> a simulated hijacked model, on every push. Not yet run with a real model.</sub></p>
+<p><sub><b>Tested so far:</b> a simulated hijacked model on every push, and <a href="https://github.com/shakthihs07-shs/read-only-agent/blob/main/docs/live-run.md">two live runs with a real Claude model</a> on fictional data. It noticed the injected instruction and changed nothing.</sub></p>
 </td>
 </tr>
 </table>
