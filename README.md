@@ -81,7 +81,7 @@ The panels show real output from the tools, on fictional data.
 <h3>Joiner-mover-leaver automation</h3>
 <p>An HR file drives Entra ID account creation, role-based group changes and offboarding. Dry run by default, with an access review mapped to ISO 27001 A.5.15 to A.5.18.</p>
 <p><b><a href="https://github.com/shakthihs07-shs/entra-jml-automation">Code</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/entra-jml-automation/blob/main/docs/sample-access-review.md">Sample access review</a></b></p>
-<p><sub><b>Tested so far:</b> mocked Microsoft Graph calls. Not yet run on a live tenant.</sub></p>
+<p><sub><b>Tested so far:</b> a real Entra test tenant with fictional people: <a href="https://github.com/shakthihs07-shs/entra-jml-automation/blob/main/docs/live-access-review.md">22 of 22 changes succeeded</a>. Not a production deployment.</sub></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/shakthihs07-shs/intune-compliance-baseline"><img src="img/baseline.png" alt="Sample compliance result: 1 of 3 devices passes every check" width="100%"></a>
