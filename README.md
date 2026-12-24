@@ -23,9 +23,9 @@
 
 | If you are hiring for… | Look at | Start here |
 |---|---|---|
-| **GRC / compliance / IT audit** | ISO 27001 SoA and risk register, GDPR record of processing, EU AI Act and NIS2 notes, an internal audit with findings, daily control checks | [Evidence pack](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/06_grc_evidence_pack.md) · [Live compliance dashboard](https://shakthihs07-shs.github.io/live-compliance/) |
+| **GRC / compliance / IT audit** | ISO 27001 SoA and risk register, GDPR record of processing, EU AI Act and NIS2 notes, an internal audit with findings, daily control checks | [Evidence pack](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/06_grc_evidence_pack.md) · [Live compliance dashboard](https://shakthihs07-shs.github.io/live-compliance/) · [Company defence lab, mapped to ISO 27001](https://github.com/shakthihs07-shs/company-defence-lab/blob/main/docs/iso27001.md) |
 | **SOC / detection** | Sigma rules mapped to ATT&CK, incident pipeline, honest ML results, AI triage with injection defences | [Rules](https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot/soc/rules) · [SOC design](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/10_live_soc_and_ai_analyst.md) |
-| **Security engineering** | Hardened containers, firewall rules, CI with 235 tests, a watchdog and monitoring, outages documented | [Honeypot](https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot) · [Agent permission auditor](https://github.com/shakthihs07-shs/mcp-permission-auditor) · [Agent tool gateway](https://github.com/shakthihs07-shs/agent-tool-gateway) · [Read-only agent](https://github.com/shakthihs07-shs/read-only-agent) |
+| **Security engineering** | Hardened containers, firewall rules, CI with 235 tests, a watchdog and monitoring, outages documented | [Honeypot](https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot) · [Agent permission auditor](https://github.com/shakthihs07-shs/mcp-permission-auditor) · [Agent tool gateway](https://github.com/shakthihs07-shs/agent-tool-gateway) · [Read-only agent](https://github.com/shakthihs07-shs/read-only-agent) · [Company defence lab](https://github.com/shakthihs07-shs/company-defence-lab) |
 | **IAM / IT operations** | Experience with Okta, Microsoft Entra ID, Intune, Jamf, SSO/MFA/SCIM, GPO and endpoint automation | [Joiner-mover-leaver automation](https://github.com/shakthihs07-shs/entra-jml-automation), [device compliance baseline](https://github.com/shakthihs07-shs/intune-compliance-baseline), experience below, and [LinkedIn](https://www.linkedin.com/in/shakthi-hassan-sangameshwara) |
 
 ## One live system, attacked every day
@@ -112,6 +112,23 @@ An internet-facing honeypot receives real attacks. Around it I built what a secu
 </td>
 </tr>
 </table>
+
+## Defend a small company, end to end
+
+A fictional 25-person company &mdash; file server, staff portal, logins and Wazuh monitoring &mdash; attacked in one scripted run, then hardened. The same attack, measured before and after:
+
+| Attacker step | Weak settings | After hardening |
+|---|---|---|
+| Account takeover with a stolen password | gets in | blocked (second factor) |
+| Targeted password guessing | gets in | account locked out |
+| Ransomware-style run on 40 files | all renamed | 27 saved, auto-contained |
+| Every attack step | &mdash; | still detected |
+
+Multi-factor login and lockout close the stolen-password paths; least privilege keeps the damage to one folder and a backup restores it; and when the ransomware alert fires, an automatic response disables the account mid-attack. Working controls mapped to ISO 27001:2022.
+
+<p><b><a href="https://github.com/shakthihs07-shs/company-defence-lab">Code and full write-up</a></b></p>
+
+<sub><b>Limits:</b> fictional data in an isolated lab. The automatic response reduces damage rather than preventing it, and locks out the real user until re-enabled.</sub>
 
 ## Four tools for identity, devices and AI agents
 
