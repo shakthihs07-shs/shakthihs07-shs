@@ -25,7 +25,7 @@
 |---|---|---|
 | **GRC / compliance / IT audit** | ISO 27001 SoA and risk register, GDPR record of processing, EU AI Act and NIS2 notes, an internal audit with findings, daily control checks | [Evidence pack](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/06_grc_evidence_pack.md) · [Live compliance dashboard](https://shakthihs07-shs.github.io/live-compliance/) |
 | **SOC / detection** | Sigma rules mapped to ATT&CK, incident pipeline, honest ML results, AI triage with injection defences | [Rules](https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot/soc/rules) · [SOC design](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/10_live_soc_and_ai_analyst.md) |
-| **Security engineering** | Hardened containers, firewall rules, CI with 235 tests, a watchdog and monitoring, outages documented | [Honeypot](https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot) · [Agent permission auditor](https://github.com/shakthihs07-shs/mcp-permission-auditor) · [Read-only agent](https://github.com/shakthihs07-shs/read-only-agent) |
+| **Security engineering** | Hardened containers, firewall rules, CI with 235 tests, a watchdog and monitoring, outages documented | [Honeypot](https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot) · [Agent permission auditor](https://github.com/shakthihs07-shs/mcp-permission-auditor) · [Agent tool gateway](https://github.com/shakthihs07-shs/agent-tool-gateway) · [Read-only agent](https://github.com/shakthihs07-shs/read-only-agent) |
 | **IAM / IT operations** | Experience with Okta, Microsoft Entra ID, Intune, Jamf, SSO/MFA/SCIM, GPO and endpoint automation | [Joiner-mover-leaver automation](https://github.com/shakthihs07-shs/entra-jml-automation), [device compliance baseline](https://github.com/shakthihs07-shs/intune-compliance-baseline), experience below, and [LinkedIn](https://www.linkedin.com/in/shakthi-hassan-sangameshwara) |
 
 ## One live system, attacked every day
@@ -88,10 +88,27 @@ An internet-facing honeypot receives real attacks. Around it I built what a secu
 </td>
 <td width="50%" valign="top">
 <h3>Live compliance platform</h3>
-<p>Tests the honeypot server and six public repositories, including its own. Each failure becomes a finding with an owner and a deadline, and closes only when a later check passes.</p>
+<p>Tests the honeypot server and my public code repositories, including its own. Each failure becomes a finding with an owner and a deadline, and closes only when a later check passes.</p>
 <p>Its first checks found <b>13 gaps in my own repositories</b>. I fixed them the same day.</p>
 <p><b><a href="https://shakthihs07-shs.github.io/live-compliance/">Open the dashboard</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/live-compliance">Code</a></b></p>
 <p><sub><b>Limits:</b> it sees only what an outsider can see, and passing a check does not mean the whole ISO control is met.</sub></p>
+</td>
+</tr>
+</table>
+
+## Assume the AI agent is already hijacked
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/shakthihs07-shs/agent-tool-gateway"><img src="img/gateway.png" alt="605 benchmark attacks by a hijacked agent: 605 succeed without the gateway, 0 with nothing approved in advance, 21 with an address book; 37 to 48 of 97 normal tasks need no approval" width="100%"></a>
+</td>
+<td width="50%" valign="top">
+<h3>Agent tool gateway</h3>
+<p>A security gateway between an AI agent and its tools. Once the agent has read untrusted content, any action the policy does not cover waits for a person.</p>
+<p>Measured on the public AgentDojo benchmark, including what it costs: <b>many normal tasks need an approval</b>.</p>
+<p><b><a href="https://github.com/shakthihs07-shs/agent-tool-gateway">Code and full results</a></b></p>
+<p><sub><b>Limits:</b> scripted attacks, not yet tried with a real AI model. The result assumes a person refuses the attack when asked, and similar gateways exist.</sub></p>
 </td>
 </tr>
 </table>
