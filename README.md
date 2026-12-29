@@ -119,6 +119,14 @@ MSc Cybersecurity, 1.5+ years in IT and compliance. My decoy server takes about 
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://shakthihs07-shs.github.io/dependency-map/"><img src="img/dependency.jpg" alt="Outage page: if Microsoft fails, 1,018 of 4,936 organisations lose email or their website" width="100%"></a>
+<h3>Germany's digital dependency map</h3>
+<p>Switch off one IT provider and see how many German hospitals, energy grid operators and banks lose email or their website.<br><sub><b>Supplier risk, DNS, Python</b><br>Public records of 4,936 organisations. Email and websites only.</sub></p>
+<p><b><a href="https://shakthihs07-shs.github.io/dependency-map/">Open live</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/dependency-map">Code</a></b></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/shakthihs07-shs/phishing-early-warning"><img src="img/phishing.png" alt="Certificate seen in the day before: 53% of reported phishing domains, 6.9% of ordinary websites; median warning 2.9 hours" width="100%"></a>
 <h3>Phishing early warning</h3>
