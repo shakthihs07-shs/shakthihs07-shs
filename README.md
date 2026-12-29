@@ -6,6 +6,8 @@
   <a href="https://www.linkedin.com/in/shakthi-hassan-sangameshwara"><img src="img/btn-linkedin.png" alt="LinkedIn" height="46"></a>
 </p>
 
+**Two ways to look around:** the [portfolio](https://shakthihs07-shs.github.io/) or the [live attack view](https://shakthihs07-shs.github.io/live/) with the turning globe.
+
 MSc Cybersecurity, 1.5+ years in IT and compliance. My decoy server takes about **320,000 attack events a day** (29 December 2026). The yellow lines show some of the countries attacking it most.
 
 ## What are you hiring for?
