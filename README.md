@@ -16,7 +16,7 @@ MSc Cybersecurity, 1.5+ years in IT and compliance. My decoy server takes about 
 
 | Role | Matching projects | Proof |
 |---|---|---|
-| **GRC and audit** | [Show me](https://shakthihs07-shs.github.io/#for-grc) | [Evidence pack](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/06_grc_evidence_pack.md) · [Risk assessment](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/08_live_service_risk_assessment.md) · [Internal audit](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/07_internal_audit_2026-11.md) |
+| **GRC and audit** | [Show me](https://shakthihs07-shs.github.io/#for-grc) | [Supplier risk assessment](https://shakthihs07-shs.github.io/dependency-map/risk-assessment.html) · [Evidence pack](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/06_grc_evidence_pack.md) · [Risk assessment](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/08_live_service_risk_assessment.md) · [Internal audit](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/07_internal_audit_2026-11.md) |
 | **IAM and IT operations** | [Show me](https://shakthihs07-shs.github.io/#for-iam) | [Access review](https://github.com/shakthihs07-shs/entra-jml-automation/blob/main/docs/live-access-review.md) |
 | **SOC and detection** | [Show me](https://shakthihs07-shs.github.io/#for-soc) | [Detection rules](https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot/soc/rules) |
 | **Security engineering** | [Show me](https://shakthihs07-shs.github.io/#for-eng) | [Honeypot code](https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot) |
@@ -123,7 +123,7 @@ MSc Cybersecurity, 1.5+ years in IT and compliance. My decoy server takes about 
 <a href="https://shakthihs07-shs.github.io/dependency-map/"><img src="img/dependency.jpg" alt="Outage page: if Microsoft fails, 1,018 of 4,936 organisations lose email or their website" width="100%"></a>
 <h3>Germany's digital dependency map</h3>
 <p>Switch off one IT provider and see how many German hospitals, energy grid operators and banks lose email or their website.<br><sub><b>Supplier risk, DNS, Python</b><br>Public records of 4,936 organisations. Email and websites only.</sub></p>
-<p><b><a href="https://shakthihs07-shs.github.io/dependency-map/">Open live</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/dependency-map">Code</a></b></p>
+<p><b><a href="https://shakthihs07-shs.github.io/dependency-map/">Open live</a> &nbsp;·&nbsp; <a href="https://shakthihs07-shs.github.io/dependency-map/risk-assessment.html">Risk assessment</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/dependency-map">Code</a></b></p>
 </td>
 </tr>
 <tr>
