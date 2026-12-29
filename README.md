@@ -123,11 +123,11 @@ Three small projects, two of them on a real language model running locally. The 
 | Command agent: attack tasks that reach a secret | 13 of 21 | 0 of 21, every blocked try logged |
 | Model scanner: a poisoned model file | runs its code when opened | found without opening it |
 
-What worked was limiting what the AI gets and what it can do, not telling it to behave. The scanner also checked five public Hugging Face models and found nothing dangerous.
+What worked was limiting what the AI gets and what it can do, not telling it to behave. The scanner also checked the **1,000 most downloaded models on Hugging Face**: no malicious code, but 78 contain files that can run code and offer no safetensors version.
 
-<p><b><a href="https://github.com/shakthihs07-shs/ai-security-projects">Code and all results</a></b></p>
+<p><b><a href="https://github.com/shakthihs07-shs/ai-security-projects">Code and all results</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/ai-security-projects/blob/main/2-model-scanner/SURVEY.md">The 1,000-model scan</a></b></p>
 
-<sub><b>Limits:</b> one small model, attacks I wrote myself, three runs each, fictional data. The numbers compare before and after; they are not rates for other AI systems.</sub>
+<sub><b>Limits:</b> the attack numbers come from one small model, attacks I wrote myself, three runs each and fictional data; they compare before and after. The scan opened only files that can carry code, and 21 of the 1,000 models were locked.</sub>
 
 ## Defend a small company, end to end
 
