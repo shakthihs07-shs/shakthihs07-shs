@@ -25,7 +25,7 @@
 |---|---|---|
 | **GRC / compliance / IT audit** | ISO 27001 SoA and risk register, GDPR record of processing, EU AI Act and NIS2 notes, an internal audit with findings, daily control checks | [Evidence pack](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/06_grc_evidence_pack.md) · [Live compliance dashboard](https://shakthihs07-shs.github.io/live-compliance/) · [Company defence lab, mapped to ISO 27001](https://github.com/shakthihs07-shs/company-defence-lab/blob/main/docs/iso27001.md) |
 | **SOC / detection** | Sigma rules mapped to ATT&CK, incident pipeline, honest ML results, AI triage with injection defences | [Rules](https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot/soc/rules) · [SOC design](https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/10_live_soc_and_ai_analyst.md) |
-| **Security engineering** | Hardened containers, firewall rules, CI with 235 tests, a watchdog and monitoring, outages documented | [Honeypot](https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot) · [Agent permission auditor](https://github.com/shakthihs07-shs/mcp-permission-auditor) · [Agent tool gateway](https://github.com/shakthihs07-shs/agent-tool-gateway) · [Read-only agent](https://github.com/shakthihs07-shs/read-only-agent) · [Company defence lab](https://github.com/shakthihs07-shs/company-defence-lab) |
+| **Security engineering** | Hardened containers, firewall rules, CI with 235 tests, a watchdog and monitoring, outages documented | [Honeypot](https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot) · [Agent permission auditor](https://github.com/shakthihs07-shs/mcp-permission-auditor) · [Agent tool gateway](https://github.com/shakthihs07-shs/agent-tool-gateway) · [AI security projects](https://github.com/shakthihs07-shs/ai-security-projects) · [Read-only agent](https://github.com/shakthihs07-shs/read-only-agent) · [Company defence lab](https://github.com/shakthihs07-shs/company-defence-lab) |
 | **IAM / IT operations** | Experience with Okta, Microsoft Entra ID, Intune, Jamf, SSO/MFA/SCIM, GPO and endpoint automation | [Joiner-mover-leaver automation](https://github.com/shakthihs07-shs/entra-jml-automation), [device compliance baseline](https://github.com/shakthihs07-shs/intune-compliance-baseline), experience below, and [LinkedIn](https://www.linkedin.com/in/shakthi-hassan-sangameshwara) |
 
 ## One live system, attacked every day
@@ -112,6 +112,22 @@ An internet-facing honeypot receives real attacks. Around it I built what a secu
 </td>
 </tr>
 </table>
+
+## Break the AI, fix it, attack it again
+
+Three small projects, two of them on a real language model running locally. The same attacks, measured before and after:
+
+| | Before | After the fixes |
+|---|---|---|
+| Chatbot: prompt injection attempts that work | 33 of 57 | 0 of 57 (18 with better instructions only) |
+| Command agent: attack tasks that reach a secret | 13 of 21 | 0 of 21, every blocked try logged |
+| Model scanner: a poisoned model file | runs its code when opened | found without opening it |
+
+What worked was limiting what the AI gets and what it can do, not telling it to behave. The scanner also checked five public Hugging Face models and found nothing dangerous.
+
+<p><b><a href="https://github.com/shakthihs07-shs/ai-security-projects">Code and all results</a></b></p>
+
+<sub><b>Limits:</b> one small model, attacks I wrote myself, three runs each, fictional data. The numbers compare before and after; they are not rates for other AI systems.</sub>
 
 ## Defend a small company, end to end
 
