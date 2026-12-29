@@ -8,7 +8,7 @@
 
 **I build security systems, run them against real attacks, and measure them honestly, including where they fail.** MSc Cybersecurity (IU Berlin) with 1.5+ years in IT operations and security compliance.
 
-**Open to** information security GRC and compliance, IT audit, IAM and junior SOC roles in **Germany and the DACH region**. Based in Berlin with a residence permit; no sponsorship needed. English (fluent), German (A2, learning).
+**Open to** information security GRC and compliance, IT audit, IAM and junior SOC roles in **Germany, the DACH region and India**. Based in Berlin with a residence permit; no sponsorship needed in Germany. English (fluent), German (A2, learning).
 
 <table>
 <tr>
