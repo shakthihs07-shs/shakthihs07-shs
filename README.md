@@ -130,7 +130,7 @@ MSc Cybersecurity, 1.5+ years in IT and compliance. My decoy server takes about 
 <td width="50%" valign="top">
 <a href="https://github.com/shakthihs07-shs/phishing-early-warning"><img src="img/phishing.png" alt="Certificate seen in the day before: 53% of reported phishing domains, 6.9% of ordinary websites; median warning 2.9 hours" width="100%"></a>
 <h3>Phishing early warning</h3>
-<p>More than half of reported phishing domains had a public certificate in the day before the report.<br><sub><b>Certificate Transparency, Python</b><br>Three days, one country's warning list.</sub></p>
+<p>Shows how early a phishing site gives itself away. 53% of reported sites had a new public certificate in the day before the report.<br><sub><b>Certificate Transparency, Python</b><br>Three days, one country's warning list.</sub></p>
 <p><b><a href="https://github.com/shakthihs07-shs/phishing-early-warning">Code and results</a></b></p>
 </td>
 <td width="50%" valign="top">
