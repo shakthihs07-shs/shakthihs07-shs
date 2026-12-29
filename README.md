@@ -115,6 +115,25 @@ MSc Cybersecurity, 1.5+ years in IT and compliance. My decoy server takes about 
 </tr>
 </table>
 
+## Measured at scale
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/shakthihs07-shs/phishing-early-warning"><img src="img/phishing.png" alt="Certificate seen in the day before: 53% of reported phishing domains, 6.9% of ordinary websites; median warning 2.9 hours" width="100%"></a>
+<h3>Phishing early warning</h3>
+<p>More than half of reported phishing domains had a public certificate in the day before the report.<br><sub><b>Certificate Transparency, Python</b><br>Three days, one country's warning list.</sub></p>
+<p><b><a href="https://github.com/shakthihs07-shs/phishing-early-warning">Code and results</a></b></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/shakthihs07-shs/ai-security-projects/blob/main/2-model-scanner/SURVEY.md"><img src="img/models.png" alt="1,000 popular AI models: 979 could be read, no malicious code found, 249 contain pickle files, 78 of those offer no safer format" width="100%"></a>
+<h3>AI model scan</h3>
+<p>I checked the 1,000 most downloaded Hugging Face models for hidden code.<br><sub><b>Pickle analysis, model supply chain</b><br>Opened only files that can carry code.</sub></p>
+<p><b><a href="https://github.com/shakthihs07-shs/ai-security-projects/blob/main/2-model-scanner/SURVEY.md">Results</a></b></p>
+</td>
+</tr>
+</table>
+
 ## Experience
 
 - **Junior IT Operations Engineer**, Pi Square Technology, 2023. Okta, Entra ID, Intune and Jamf for 200+ devices. Supported SOC 2 and ISO 27001 audits with zero findings.
