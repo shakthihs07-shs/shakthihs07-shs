@@ -59,6 +59,14 @@ MSc Cybersecurity, 1.5+ years in IT and compliance. The live decoy server takes 
 <table>
 <tr>
 <td colspan="2" valign="top">
+<a href="https://shakthihs07-shs.github.io/ai-intruder-trap/"><img src="img/intruder.png" alt="Floor plan of a fictional company. The AI followed the hidden note and ended in the room with invented customers." width="100%"></a>
+<h3>AI Intruder Trap</h3>
+<p>A real AI model breaks into a fictional company and hunts for the customer list. Traps expose it and hand it invented customers instead. Without traps the AI stole the real list in 23 of 25 break-ins, with all traps in 0 of 50.<br><sub><b>Honeytokens, local AI models, Python</b><br>Two small AI models, invented data. Not tested against real attackers or the strongest AI models.</sub></p>
+<p><b><a href="https://shakthihs07-shs.github.io/ai-intruder-trap/">Watch the break-ins</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/ai-intruder-trap">Code and results</a></b></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 <a href="https://shakthihs07-shs.github.io/payment-approval-guard/"><img src="img/payment.jpg" alt="The bank without guards loses 10 million euros. The bank with three guards loses nothing." width="100%"></a>
 <h3>Payment approval guard</h3>
 <p>What if a thief edits the rule that two people must approve a payment? Two fictional banks face the same attack, based on a real bank theft. Only the one with separate guards keeps its money.<br><sub><b>Digital signatures, separation of duties, Node.js</b><br>Invented payments. A thief with three genuine approver keys can still take everything.</sub></p>
