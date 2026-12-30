@@ -58,6 +58,14 @@ MSc Cybersecurity, 1.5+ years in IT and compliance. My decoy server takes about 
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://shakthihs07-shs.github.io/payment-approval-guard/"><img src="img/payment.jpg" alt="The bank without guards loses 10 million euros. The bank with three guards loses nothing." width="100%"></a>
+<h3>Payment approval guard</h3>
+<p>What if a thief edits the rule that two people must approve a payment? I rebuilt a real bank theft with two fictional banks and tested what stops it.<br><sub><b>Digital signatures, separation of duties, Node.js</b><br>Invented payments. A thief with three genuine approver keys can still take everything.</sub></p>
+<p><b><a href="https://shakthihs07-shs.github.io/payment-approval-guard/">Watch the attack</a> &nbsp;·&nbsp; <a href="https://shakthihs07-shs.github.io/payment-approval-guard/risk-assessment.html">Risk assessment</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/payment-approval-guard">Code</a></b></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/shakthihs07-shs/entra-jml-automation"><img src="img/jml.png" alt="Dry run for a leaver: disable account, revoke sessions and remove 3 access groups are planned; the mail group needs a person" width="100%"></a>
 <h3>Entra ID joiner-mover-leaver</h3>
