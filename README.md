@@ -1,4 +1,4 @@
-<a href="https://shakthihs07-shs.github.io/"><img src="img/sky.svg" alt="Shakthi Hassan Sangameshwara. I attack my own systems, fix them, and attack them again. Open to security jobs in Germany and India." width="100%"></a>
+<a href="https://shakthihs07-shs.github.io/"><img src="img/sky.svg" alt="Shakthi Hassan Sangameshwara. Attack it. Fix it. Attack it again. Open to security jobs in Germany and India." width="100%"></a>
 
 <p>
   <a href="https://shakthihs07-shs.github.io/"><img src="img/btn-portfolio.png" alt="Portfolio" height="46"></a>&nbsp;
@@ -8,7 +8,7 @@
 
 **Two ways to look around:** the [portfolio](https://shakthihs07-shs.github.io/) or the [live attack view](https://shakthihs07-shs.github.io/live/) with the turning globe.
 
-MSc Cybersecurity, 1.5+ years in IT and compliance. My decoy server takes about **320,000 attack events a day** (29 December 2026). The yellow lines show some of the countries attacking it most.
+MSc Cybersecurity, 1.5+ years in IT and compliance. The live decoy server takes about **320,000 attack events a day** (29 December 2026). The yellow lines show some of the countries attacking it most.
 
 ## What are you hiring for?
 
@@ -28,7 +28,7 @@ MSc Cybersecurity, 1.5+ years in IT and compliance. My decoy server takes about 
 <td width="50%" valign="top">
 <a href="https://shakthihs07-shs.github.io/live-compliance/"><img src="img/compliance.jpg" alt="Live compliance dashboard on 24 December 2026" width="100%"></a>
 <h3>Live compliance platform</h3>
-<p>Checks ten ISO 27001 controls on real systems every day. I fixed the first 13 gaps it found.<br><sub><b>ISO 27001 Annex A</b><br>Outside view only, not a certification.</sub></p>
+<p>Checks ten ISO 27001 controls on real systems every day. The first 13 gaps it found are fixed.<br><sub><b>ISO 27001 Annex A</b><br>Outside view only, not a certification.</sub></p>
 <p><b><a href="https://shakthihs07-shs.github.io/live-compliance/">Open live</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/live-compliance">Code</a></b></p>
 </td>
 <td width="50%" valign="top">
@@ -42,13 +42,13 @@ MSc Cybersecurity, 1.5+ years in IT and compliance. My decoy server takes about 
 <td width="50%" valign="top">
 <a href="https://shakthihs07-shs.github.io/ids-demo/tracker/"><img src="img/tracker.jpg" alt="Live attack tracker with attacks, sources and countries" width="100%"></a>
 <h3>Attack tracker</h3>
-<p>A decoy server that real attackers hit over 100,000 times a day.<br><sub><b>OpenCanary, Docker</b><br>One small server, run by me.</sub></p>
+<p>A decoy server that real attackers hit over 100,000 times a day.<br><sub><b>OpenCanary, Docker</b><br>One small server.</sub></p>
 <p><b><a href="https://shakthihs07-shs.github.io/ids-demo/tracker/">Open live</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot">Code</a></b></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://shakthihs07-shs.github.io/ids-demo/live/"><img src="img/detector.jpg" alt="Detector sorting network traffic into alert, review and allow" width="100%"></a>
 <h3>AI intrusion detector</h3>
-<p>My MSc thesis. Scored 99.9% in the lab, but 79.6% on attacks it had never seen.<br><sub><b>scikit-learn, ONNX</b><br>Scores are F1.</sub></p>
+<p>MSc thesis. Scored 99.9% in the lab, but 79.6% on attacks it had never seen.<br><sub><b>scikit-learn, ONNX</b><br>Scores are F1.</sub></p>
 <p><b><a href="https://shakthihs07-shs.github.io/ids-demo/live/">Try it live</a> &nbsp;·&nbsp; <a href="https://shakthihs07-shs.github.io/ids-demo/">Results</a></b></p>
 </td>
 </tr>
@@ -61,7 +61,7 @@ MSc Cybersecurity, 1.5+ years in IT and compliance. My decoy server takes about 
 <td colspan="2" valign="top">
 <a href="https://shakthihs07-shs.github.io/payment-approval-guard/"><img src="img/payment.jpg" alt="The bank without guards loses 10 million euros. The bank with three guards loses nothing." width="100%"></a>
 <h3>Payment approval guard</h3>
-<p>What if a thief edits the rule that two people must approve a payment? I rebuilt a real bank theft with two fictional banks and tested what stops it.<br><sub><b>Digital signatures, separation of duties, Node.js</b><br>Invented payments. A thief with three genuine approver keys can still take everything.</sub></p>
+<p>What if a thief edits the rule that two people must approve a payment? Two fictional banks face the same attack, based on a real bank theft. Only the one with separate guards keeps its money.<br><sub><b>Digital signatures, separation of duties, Node.js</b><br>Invented payments. A thief with three genuine approver keys can still take everything.</sub></p>
 <p><b><a href="https://shakthihs07-shs.github.io/payment-approval-guard/">Watch the attack</a> &nbsp;·&nbsp; <a href="https://shakthihs07-shs.github.io/payment-approval-guard/risk-assessment.html">Risk assessment</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/payment-approval-guard">Code</a></b></p>
 </td>
 </tr>
@@ -83,7 +83,7 @@ MSc Cybersecurity, 1.5+ years in IT and compliance. My decoy server takes about 
 <td width="50%" valign="top">
 <a href="https://github.com/shakthihs07-shs/company-defence-lab"><img src="img/lab.png" alt="Same attack after hardening: stolen password stopped, password guessing locked out, SSH refused, file scrambling still worked, 15 of 15 files restored" width="100%"></a>
 <h3>Company defence lab</h3>
-<p>A fictional company, attacked before and after I secured it.<br><sub><b>Wazuh, Keycloak, ISO 27001</b><br>Isolated lab, invented data.</sub></p>
+<p>A fictional company, attacked before and after hardening.<br><sub><b>Wazuh, Keycloak, ISO 27001</b><br>Isolated lab, invented data.</sub></p>
 <p><b><a href="https://github.com/shakthihs07-shs/company-defence-lab">Code and report</a> &nbsp;·&nbsp; <a href="https://github.com/shakthihs07-shs/company-defence-lab/blob/main/docs/iso27001.md">ISO 27001 mapping</a></b></p>
 </td>
 <td width="50%" valign="top">
@@ -97,13 +97,13 @@ MSc Cybersecurity, 1.5+ years in IT and compliance. My decoy server takes about 
 <td width="50%" valign="top">
 <a href="https://github.com/shakthihs07-shs/ai-security-projects"><img src="img/ai-security.png" alt="Attacks that worked: chatbot 33 of 57 before and 0 after; agent 13 of 21 before and 0 after" width="100%"></a>
 <h3>AI security testing</h3>
-<p>I broke a chatbot and an AI agent, fixed them and attacked again.<br><sub><b>Prompt injection, least privilege</b><br>My own attacks, one small model.</sub></p>
+<p>A chatbot and an AI agent, attacked before and after their fixes.<br><sub><b>Prompt injection, least privilege</b><br>Attacks written for this project, one small model.</sub></p>
 <p><b><a href="https://github.com/shakthihs07-shs/ai-security-projects">Code and results</a></b></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://shakthihs07-shs.github.io/#replay"><img src="img/replay.png" alt="Attack replay: 33 of 57 attacks on the chatbot worked before the fixes, 0 of 57 after" width="100%"></a>
 <h3>Attack replay</h3>
-<p>Switch my fixes on and off and watch how many attacks still work.<br><sub><b>Interactive, on my portfolio</b><br>Recorded results.</sub></p>
+<p>Switch the fixes on and off and watch how many attacks still work.<br><sub><b>Interactive, on the portfolio</b><br>Recorded results.</sub></p>
 <p><b><a href="https://shakthihs07-shs.github.io/#replay">Play it</a></b></p>
 </td>
 </tr>
@@ -144,7 +144,7 @@ MSc Cybersecurity, 1.5+ years in IT and compliance. My decoy server takes about 
 <td width="50%" valign="top">
 <a href="https://github.com/shakthihs07-shs/ai-security-projects/blob/main/2-model-scanner/SURVEY.md"><img src="img/models.png" alt="1,000 popular AI models: 979 could be read, no malicious code found, 249 contain pickle files, 78 of those offer no safer format" width="100%"></a>
 <h3>AI model scan</h3>
-<p>I checked the 1,000 most downloaded Hugging Face models for hidden code.<br><sub><b>Pickle analysis, model supply chain</b><br>Opened only files that can carry code.</sub></p>
+<p>The 1,000 most downloaded Hugging Face models, checked for hidden code.<br><sub><b>Pickle analysis, model supply chain</b><br>Opened only files that can carry code.</sub></p>
 <p><b><a href="https://github.com/shakthihs07-shs/ai-security-projects/blob/main/2-model-scanner/SURVEY.md">Results</a></b></p>
 </td>
 </tr>
